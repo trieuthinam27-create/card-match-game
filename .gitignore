@@ -1,0 +1,31 @@
+# Build outputs
+build/
+library/
+temp/
+local/
+profiles/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Cocos Creator
+*.meta
+!assets/**/*.meta
+
+# WeChat
+project.config.json
+project.private.config.json
+
+# Cloud
+.cloud/

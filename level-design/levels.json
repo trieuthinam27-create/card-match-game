@@ -1,0 +1,89 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "新手教学",
+      "description": "学习基础玩法",
+      "config": {
+        "rows": 3,
+        "cols": 3,
+        "layers": 1,
+        "cardTypes": 2,
+        "timeLimit": 0,
+        "shuffleCount": 0
+      },
+      "rewards": {
+        "coins": 10,
+        "exp": 5
+      }
+    },
+    {
+      "id": 2,
+      "name": "初试身手",
+      "description": "正常难度开始",
+      "config": {
+        "rows": 4,
+        "cols": 4,
+        "layers": 2,
+        "cardTypes": 4,
+        "timeLimit": 120,
+        "shuffleCount": 1
+      },
+      "rewards": {
+        "coins": 20,
+        "exp": 10
+      }
+    },
+    {
+      "id": 3,
+      "name": "小有挑战",
+      "description": "开始有遮挡",
+      "config": {
+        "rows": 5,
+        "cols": 5,
+        "layers": 2,
+        "cardTypes": 6,
+        "timeLimit": 150,
+        "shuffleCount": 1
+      },
+      "rewards": {
+        "coins": 30,
+        "exp": 15
+      }
+    },
+    {
+      "id": 4,
+      "name": "渐入佳境",
+      "description": "层数增加",
+      "config": {
+        "rows": 5,
+        "cols": 5,
+        "layers": 3,
+        "cardTypes": 8,
+        "timeLimit": 180,
+        "shuffleCount": 2
+      },
+      "rewards": {
+        "coins": 50,
+        "exp": 25
+      }
+    },
+    {
+      "id": 5,
+      "name": "地狱模式",
+      "description": "真正的挑战开始",
+      "config": {
+        "rows": 6,
+        "cols": 6,
+        "layers": 3,
+        "cardTypes": 10,
+        "timeLimit": 240,
+        "shuffleCount": 2
+      },
+      "rewards": {
+        "coins": 100,
+        "exp": 50
+      }
+    }
+  ]
+}
